@@ -6,6 +6,6 @@
     "strictNullChecks": false
   },
   "include": [
-    "src/**/*.ts"
+    "src/**/*.js"
   ]
 }

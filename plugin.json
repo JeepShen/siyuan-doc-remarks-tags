@@ -1,8 +1,8 @@
 {
-  "name": "plugin-sample",
-  "author": "Vanessa",
-  "url": "https://github.com/siyuan-note/plugin-sample",
-  "version": "0.5.2",
+  "name": "doc-remarks-tags",
+  "author": "custom",
+  "url": "https://github.com/JeepShen/siyuan-doc-remarks-tags",
+  "version": "0.1.0",
   "minAppVersion": "3.8.5",
   "kernels": [
     "windows",
@@ -32,19 +32,15 @@
     "desktop-window",
     "all"
   ],
-  "settingsWindow": true,
+  "settingsWindow": false,
   "disabledInPublish": false,
-  "publish": {
-    "resources": [],
-    "data": ["readonlyText"]
-  },
   "displayName": {
-    "default": "Plugin Sample",
-    "zh-CN": "插件示例"
+    "default": "Document Remarks & Tags",
+    "zh-CN": "备注标签侧栏"
   },
   "description": {
-    "default": "This is a plugin development sample",
-    "zh-CN": "这是一个插件开发示例"
+    "default": "Show the document block remarks and tags in a Feishu-comments-like side panel.",
+    "zh-CN": "在页面右侧以类似飞书文档评论的方式展示/隐藏本文档的块备注与标签列表。"
   },
   "readme": {
     "default": "README.md",
@@ -52,17 +48,15 @@
   },
   "icon": "icon.png",
   "preview": "preview.png",
-  "funding": {
-    "openCollective": "",
-    "patreon": "",
-    "github": "",
-    "custom": [
-      "https://ld246.com/sponsor"
-    ]
-  },
   "keywords": [
-    "开发者参考",
-    "developer reference",
-    "示例插件"
+    "备注",
+    "标签",
+    "评论",
+    "侧边栏",
+    "browser",
+    "remarks",
+    "tags",
+    "comments",
+    "side panel"
   ]
 }
